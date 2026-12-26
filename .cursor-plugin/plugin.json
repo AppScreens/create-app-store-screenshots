@@ -1,0 +1,30 @@
+{
+  "name": "appscreens",
+  "displayName": "AppScreens",
+  "version": "1.0.0",
+  "description": "Turn real app captures into editable App Store and Google Play screenshots in Cursor. Write captions, preview each size and export a ZIP with AppScreens MCP.",
+  "author": {
+    "name": "AppScreens",
+    "email": "hello@appscreens.com"
+  },
+  "homepage": "https://appscreens.com/developers/connect",
+  "repository": "https://github.com/AppScreens/create-app-store-screenshots",
+  "logo": "./assets/appscreens.png",
+  "keywords": [
+    "app-store-screenshots",
+    "google-play-screenshots",
+    "ios",
+    "android",
+    "localization",
+    "aso",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "design",
+    "mobile",
+    "screenshots",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

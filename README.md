@@ -8,11 +8,25 @@ Start free with a template or a blank layout. Upload your app screens, edit capt
 
 ## Create screenshots with your AI agent
 
-Use Claude, Codex or Cursor to create and update your screenshots in a conversation. AppScreens skills guide screenshot design, inspiration, audits and release workflows. The MCP connection lets your agent work with editable projects, render previews and prepare exports. You can open the same project in the visual editor to make changes yourself. Some skills, including inspiration and screenshot audits, also work without connecting an account.
+Turn real app captures into editable App Store and Google Play screenshots in minutes. Ask Cursor, Claude, ChatGPT or Codex to choose a template, write captions and preview each size through the hosted [AppScreens MCP server](https://appscreens.com/app-store-screenshots-mcp). Open the same project in your browser or ask your agent to update it for the next release.
 
-> Turn these app captures into five iPhone screenshots using my branding. Show me a preview, then add a German version.
+### Connect AppScreens to Cursor
 
-All plans include MCP access. Free supports previews with Free features; localization, cloud exports and direct store uploads require a supported paid plan. [See pricing](https://appscreens.com/pricing).
+This repository contains the official [Cursor plugin](.cursor-plugin/plugin.json). It connects Cursor to `https://api.appscreens.com/mcp` over Streamable HTTP. You can also select Cursor in the [connection guide](https://appscreens.com/developers/connect) and choose **Add to Cursor**. Keep only one AppScreens connection enabled.
+
+1. Open **Customize → MCPs** in Cursor. Find **appscreens** and choose **Connect** if sign-in hasn't started.
+2. Sign in to AppScreens in your browser, review the permissions and approve access through OAuth.
+3. Start a new Agent chat, attach a capture you have permission to share with AppScreens and try the first prompt below.
+
+> Use AppScreens to turn this app capture into an editable iPhone App Store screenshot. Pick a free template, keep the app interface intact and write a short headline based on what's visible. Use only Free features and show me a preview before exporting.
+
+Once you've reviewed the preview, ask Cursor to check and export the screenshot.
+
+> Check that the screenshot uses only Free features. Validate the included iPhone sizes and export a full-resolution ZIP.
+
+The plugin is free and requires an AppScreens account. Create one project with up to five screens for your own app on Free. Use the included tools to export a full-resolution ZIP in essential iOS and Android sizes. Upload the files yourself or choose a [paid plan](https://appscreens.com/pricing) for 200+ template sets, translation for 80+ locales and direct uploads to App Store Connect and Google Play after your approval.
+
+AppScreens provides this connector and may suggest its own paid service. See the [terms](https://appscreens.com/terms), [privacy policy](https://appscreens.com/privacy) and [support center](https://help.appscreens.com/).
 
 [Build a prompt for your app](https://appscreens.com/app-store-screenshots-mcp#mcp-first-prompt)
 
@@ -88,7 +102,7 @@ The Model Context Protocol (MCP) connects Claude Code, Claude Desktop and web, C
 The examples above were rendered from editable AppScreens projects. Follow the [complete Codex walkthrough](https://appscreens.com/blog/create-app-store-screenshots-codex), or use the [prompt builder](https://appscreens.com/app-store-screenshots-mcp#mcp-first-prompt) to start with your own app.
 
 1. **Connect using the website instructions.** Choose your client in the [connection guide](https://appscreens.com/developers/connect). Install the AppScreens plugin where supported, or add the hosted MCP server, then sign in to AppScreens and approve access.
-2. **Add the skills if needed.** The plugin includes the AppScreens skills. For a manual installation, follow the [skills page](https://appscreens.com/developers/skills). The skills guide the workflow, and MCP supplies the tools.
+2. **Add the skills if needed.** The Cursor connector works on its own. Install the [optional AppScreens skills](https://appscreens.com/developers/skills) separately for screenshot inspiration, audits, reference matching, A/B test planning and release preparation.
 3. **Check your connection.** Use the prompt "Check my AppScreens connection and tell me what you can do with my account." This reads setup, capabilities and usage before making changes. See the [API and MCP reference](https://appscreens.com/developers/reference) for supported operations.
 4. **Give the agent your app and the job.** Supply captures, a project or template, and the required stores, devices and languages. Follow the [workflow guides](https://appscreens.com/developers/guides), review the rendered previews and approve store delivery separately.
 
