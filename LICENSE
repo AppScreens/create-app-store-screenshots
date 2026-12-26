@@ -1,0 +1,73 @@
+AppScreens Connector License 1.0
+
+Copyright (c) 2026 Salty Bytes Pty Ltd, trading as AppScreens.
+ABN 88 651 300 015. All rights reserved except as granted below.
+SPDX-License-Identifier: LicenseRef-AppScreens-Connector
+
+1. Scope
+
+This license covers the AppScreens connector configuration and documentation
+in this repository (.cursor-plugin/plugin.json, mcp.json and the text of
+README.md). The bundled logo at assets/appscreens.png is subject to the
+limited permissions in sections 2 and 4. Linked or embedded screenshots,
+artwork and third-party materials remain subject to their own rights and
+licenses.
+
+2. Free use with any compatible client
+
+AppScreens grants everyone a worldwide, non-exclusive, royalty-free license
+to download, copy, install, access, use and privately adapt the configuration
+and documentation to evaluate, integrate with or use AppScreens through any
+compatible client. This includes personal use, internal business use and
+authorized work for clients.
+
+You may share the necessary private copies and adaptations with staff,
+contractors and clients for these purposes. They receive the same permissions
+directly from AppScreens. You may allow AI assistants and service providers
+acting for you to process, store and cache those materials as needed for
+these uses. Keep this license and copyright notice with shared copies and
+identify your changes. You may copy and display the bundled logo as needed
+to identify the AppScreens connector. No other trademark rights are granted
+here.
+
+3. Service, exports and skills
+
+The connector is free. Hosted API and MCP access requires an AppScreens
+account and is subject to your plan, permissions, usage limits and the
+service terms at https://appscreens.com/terms.
+
+You keep your existing rights in your inputs and outputs. Use of exports,
+including paid client deliverables, remains subject to the applicable export
+licence at https://appscreens.com/licence and any separate rights in assets.
+This license does not expand those permissions or grant access to paid features.
+
+The AppScreens application, server implementation, templates, fonts and
+other service assets are outside this license. Separately distributed skills
+remain subject to the AppScreens Skills License included with those packages.
+
+4. Distribution and restrictions
+
+Marketplaces and directories authorized by AppScreens through an official
+submission or written permission, and their service providers, may review,
+scan, index, cache, display, package, promote, distribute and install the
+official connector, including its logo, for those purposes. Preserve notices
+with distributed source copies. Nothing here limits rights separately granted
+to platforms or users under terms accepted by AppScreens, including applicable
+marketplace and GitHub terms, or rights under applicable law.
+
+Except as permitted above or with written permission from AppScreens, you
+may not publish, redistribute, sell or sublicense the connector or adaptations,
+or use the configuration or documentation to supply a competing screenshot
+design, localization, rendering or store listing service. This does not
+restrict independent development, general knowledge, methods, facts,
+authorized client work or permitted outputs. Do not present a modified
+connector as an official AppScreens release.
+
+5. Warranty and statutory rights
+
+The connector is provided as is to the extent permitted by law. Nothing in
+this license excludes or limits rights or remedies that cannot lawfully be
+excluded or limited, including Australian Consumer Law consumer guarantees
+and applicable copyright exceptions.
+
+Permissions and questions: hello@appscreens.com

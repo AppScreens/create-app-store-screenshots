@@ -2,6 +2,7 @@
   "name": "appscreens",
   "displayName": "AppScreens",
   "version": "1.0.0",
+  "license": "LicenseRef-AppScreens-Connector",
   "description": "Turn real app captures into editable App Store and Google Play screenshots in Cursor. Write captions, preview each size and export a ZIP with AppScreens MCP.",
   "author": {
     "name": "AppScreens",
