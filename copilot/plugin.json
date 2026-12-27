@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "appscreens",
+  "version": "1.0.0",
+  "description": "Create editable App Store and Google Play screenshots from real app captures with AppScreens MCP. Ask GitHub Copilot to write captions, preview device sizes and export a ZIP, then update the same project for your next release.",
+  "author": {
+    "name": "AppScreens",
+    "url": "https://appscreens.com"
+  },
+  "homepage": "https://appscreens.com/developers/connect",
+  "repository": "https://github.com/AppScreens/create-app-store-screenshots",
+  "license": "LicenseRef-AppScreens-Connector",
+  "keywords": [
+    "mcp",
+    "app-store-screenshots",
+    "google-play-screenshots",
+    "ios",
+    "android",
+    "localization",
+    "aso",
+    "app-store-connect"
+  ]
+}

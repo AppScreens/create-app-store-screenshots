@@ -7,11 +7,11 @@ SPDX-License-Identifier: LicenseRef-AppScreens-Connector
 1. Scope
 
 This license covers the AppScreens connector configuration and documentation
-in this repository (.cursor-plugin/plugin.json, mcp.json and the text of
-README.md). The bundled logo at assets/appscreens.png is subject to the
-limited permissions in sections 2 and 4. Linked or embedded screenshots,
-artwork and third-party materials remain subject to their own rights and
-licenses.
+in this repository (.cursor-plugin/plugin.json, mcp.json, copilot/plugin.json,
+copilot/mcp.json and the text of README.md and copilot/README.md).
+The bundled logo at assets/appscreens.png is subject to the limited
+permissions in sections 2 and 4. Linked or embedded screenshots, artwork
+and third-party materials remain subject to their own rights and licenses.
 
 2. Free use with any compatible client
 
